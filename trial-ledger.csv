@@ -1,0 +1,7 @@
+date,project,variant,window,notes
+2026-10-24,Project 1 - 200-Day Question,SMA150,"IS 2000-2015; OOS 2016-2026; Full 2000-2026","Robustness variant; frozen spec; results in project-1/project1_results.csv"
+2026-10-24,Project 1 - 200-Day Question,SMA200,"IS 2000-2015; OOS 2016-2026; Full 2000-2026","Primary variant; frozen spec; results in project-1/project1_results.csv"
+2026-10-24,Project 1 - 200-Day Question,SMA250,"IS 2000-2015; OOS 2016-2026; Full 2000-2026","Robustness variant; frozen spec; results in project-1/project1_results.csv"
+2026-10-24,Project 2 - Diversified TSMOM,TSMOM-6M,"IS 2007-2015; OOS 2016-2026; Full 2007-2026","Robustness variant (6-month lookback); frozen spec; results in project-2/project2_results.csv"
+2026-10-24,Project 2 - Diversified TSMOM,TSMOM-10M,"IS 2007-2015; OOS 2016-2026; Full 2007-2026","Robustness variant (10-month lookback); frozen spec; results in project-2/project2_results.csv"
+2026-10-24,Project 2 - Diversified TSMOM,TSMOM-12M,"IS 2007-2015; OOS 2016-2026; Full 2007-2026","Primary variant (12-month lookback); frozen spec; DOES NOT SURVIVE OOS survives test (passes drawdown prong only); results in project-2/project2_results.csv"

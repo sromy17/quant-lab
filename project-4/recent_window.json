@@ -1,0 +1,144 @@
+{
+  "window": {
+    "start": "2026-08-14",
+    "end": "2026-11-13"
+  },
+  "strategy_ret_pct": -20.18,
+  "spy_ret_pct": -2.59,
+  "basket_ret_pct": -15.66,
+  "events": [
+    {
+      "date": "2026-07-31",
+      "holdings": [
+        "MRVL",
+        "SNDK",
+        "MU",
+        "AMD",
+        "AMAT"
+      ],
+      "entries": [],
+      "exits": []
+    },
+    {
+      "date": "2026-08-31",
+      "holdings": [
+        "MRVL",
+        "SNDK",
+        "AMD",
+        "MU",
+        "CRM"
+      ],
+      "entries": [
+        {
+          "name": "CRM",
+          "rank": 5,
+          "mom126_pct": 34.2
+        }
+      ],
+      "exits": [
+        {
+          "name": "AMAT",
+          "reason": "fell out of top 5 (momentum rank #10)"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "holdings": [
+        "MU",
+        "AMD",
+        "SNDK",
+        "MRVL",
+        "LRCX"
+      ],
+      "entries": [
+        {
+          "name": "LRCX",
+          "rank": 5,
+          "mom126_pct": 54.0
+        }
+      ],
+      "exits": [
+        {
+          "name": "CRM",
+          "reason": "fell out of top 5 (momentum rank #14)"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "holdings": [
+        "MU",
+        "AMD",
+        "MSFT",
+        "CRM",
+        "AAPL"
+      ],
+      "entries": [
+        {
+          "name": "MSFT",
+          "rank": 3,
+          "mom126_pct": 26.4
+        },
+        {
+          "name": "CRM",
+          "rank": 4,
+          "mom126_pct": 25.2
+        },
+        {
+          "name": "AAPL",
+          "rank": 5,
+          "mom126_pct": 23.2
+        }
+      ],
+      "exits": [
+        {
+          "name": "SNDK",
+          "reason": "fell below EMA200"
+        },
+        {
+          "name": "MRVL",
+          "reason": "fell out of top 5 (momentum rank #6)"
+        },
+        {
+          "name": "LRCX",
+          "reason": "fell below EMA200"
+        }
+      ]
+    }
+  ],
+  "current_top5_asof_latest_close": [
+    {
+      "name": "CRM",
+      "mom126_pct": 26.1,
+      "close": 217.84,
+      "ema200": 214.42
+    },
+    {
+      "name": "AMD",
+      "mom126_pct": 25.9,
+      "close": 534.06,
+      "ema200": 443.46
+    },
+    {
+      "name": "MSFT",
+      "mom126_pct": 24.7,
+      "close": 523.88,
+      "ema200": 469.48
+    },
+    {
+      "name": "AAPL",
+      "mom126_pct": 18.9,
+      "close": 356.27,
+      "ema200": 306.91
+    },
+    {
+      "name": "MU",
+      "mom126_pct": 7.4,
+      "close": 778.31,
+      "ema200": 769.57
+    }
+  ],
+  "sndk_ever_held": true,
+  "sndk_first_eligible_note": "SNDK first valid price 2025-02-13; 252-day history reached ~Feb 2026"
+}

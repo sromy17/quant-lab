@@ -1,0 +1,158 @@
+{
+  "window": {
+    "start": "2015-12-31",
+    "end": "2026-11-13"
+  },
+  "strategy_full": {
+    "start": "2015-12-31",
+    "end": "2026-11-13",
+    "final_value": 528702.43,
+    "total_return_pct": 5189.67,
+    "cagr_pct": 44.07,
+    "sharpe": 1.162,
+    "max_dd_pct": -47.85,
+    "vol_pct": 37.6
+  },
+  "strategy_is": {
+    "start": "2015-12-31",
+    "end": "2020-12-31",
+    "final_value": 113835.74,
+    "total_return_pct": 1038.93,
+    "cagr_pct": 62.63,
+    "sharpe": 1.603,
+    "max_dd_pct": -39.62,
+    "vol_pct": 34.04
+  },
+  "strategy_oos": {
+    "start": "2020-12-31",
+    "end": "2026-11-13",
+    "final_value": 528702.43,
+    "total_return_pct": 364.44,
+    "cagr_pct": 29.92,
+    "sharpe": 0.852,
+    "max_dd_pct": -47.85,
+    "vol_pct": 40.4
+  },
+  "spy_full": {
+    "start": "2015-12-31",
+    "end": "2026-11-13",
+    "final_value": 43999.8,
+    "total_return_pct": 340.0,
+    "cagr_pct": 14.6,
+    "sharpe": 0.86,
+    "max_dd_pct": -33.72,
+    "vol_pct": 17.72
+  },
+  "spy_is": {
+    "start": "2015-12-31",
+    "end": "2020-12-31",
+    "final_value": 20198.67,
+    "total_return_pct": 101.99,
+    "cagr_pct": 15.09,
+    "sharpe": 0.841,
+    "max_dd_pct": -33.72,
+    "vol_pct": 18.87
+  },
+  "spy_oos": {
+    "start": "2020-12-31",
+    "end": "2026-11-13",
+    "final_value": 43999.8,
+    "total_return_pct": 117.84,
+    "cagr_pct": 14.19,
+    "sharpe": 0.881,
+    "max_dd_pct": -24.5,
+    "vol_pct": 16.68
+  },
+  "basket_full": {
+    "start": "2015-12-31",
+    "end": "2026-11-13",
+    "final_value": 354904.99,
+    "total_return_pct": 3449.05,
+    "cagr_pct": 38.87,
+    "sharpe": 1.104,
+    "max_dd_pct": -52.93,
+    "vol_pct": 35.56
+  },
+  "basket_is": {
+    "start": "2015-12-31",
+    "end": "2020-12-31",
+    "final_value": 67995.17,
+    "total_return_pct": 579.95,
+    "cagr_pct": 46.7,
+    "sharpe": 1.402,
+    "max_dd_pct": -34.04,
+    "vol_pct": 30.78
+  },
+  "basket_oos": {
+    "start": "2020-12-31",
+    "end": "2026-11-13",
+    "final_value": 354904.99,
+    "total_return_pct": 421.96,
+    "cagr_pct": 32.53,
+    "sharpe": 0.917,
+    "max_dd_pct": -52.93,
+    "vol_pct": 39.2
+  },
+  "trading": {
+    "n_rebalances": 131,
+    "total_buys": 5316984.63,
+    "total_sells": 5312299.93,
+    "total_costs": 5315.3,
+    "costs_is": 631.8,
+    "costs_oos": 4683.5,
+    "avg_equity": 137427.35,
+    "turnover_per_year": 3.558,
+    "pct_months_fully_invested": 92.4,
+    "final_holdings": [
+      "MU",
+      "AMD",
+      "MSFT",
+      "CRM",
+      "AAPL"
+    ],
+    "last_rebalance": "2026-10-30",
+    "final_weights_pct": {
+      "MU": 17.9,
+      "AMD": 21.5,
+      "MSFT": 20.4,
+      "CRM": 19.3,
+      "AAPL": 21.0
+    },
+    "final_cash_pct": 0.0
+  },
+  "basket_names": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AVGO",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA",
+    "NFLX",
+    "CRM",
+    "ORCL",
+    "QCOM",
+    "TXN",
+    "AMD",
+    "MU",
+    "MRVL",
+    "LRCX",
+    "AMAT",
+    "KLAC"
+  ],
+  "basket_excluded": [
+    "SNDK"
+  ],
+  "survival_full": {
+    "sharpe_gt_spy": true,
+    "maxdd_smaller_than_spy": false,
+    "cagr_within_2pp_of_spy": true
+  },
+  "survival_oos": {
+    "sharpe_gt_spy": false,
+    "maxdd_smaller_than_spy": false,
+    "cagr_within_2pp_of_spy": true
+  },
+  "survives": false
+}
